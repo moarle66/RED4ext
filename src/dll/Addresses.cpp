@@ -38,6 +38,9 @@ std::uintptr_t Addresses::Resolve(std::uint32_t aHash) const
     const auto it = m_addresses.find(aHash);
     if (it == m_addresses.end())
     {
+        spdlog::error(
+            "ADDRESS NOT FOUND: Hash {} (0x{:08X})",
+            aHash, aHash);
         return 0;
     }
 
