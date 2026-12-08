@@ -13,7 +13,7 @@ constexpr std::uint32_t CBaseEngine_LoadScripts = 280894982UL;
 
 constexpr std::uint32_t CGameApplication_AddState = 4223801011UL;
 
-constexpr std::uint32_t GameInstance_CollectSaveableSystems = 3230163856ul;
+constexpr std::uint32_t GameInstance_CollectSaveableSystems = 2463049284ul;
 constexpr std::uint32_t Global_ExecuteProcess = 2203918127UL;
 constexpr std::uint32_t GsmState_SessionActive_ReportErrorCode = 2141394294UL;
 
